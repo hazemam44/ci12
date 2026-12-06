@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const { average, letter } = require('../src/grades');
 
 test('average of [90, 80, 70] is 80', () => {
-  assert.equal(average([90, 80, 70]), 60);
+  assert.equal(average([90, 80, 70]), 80);
 });
 
 test('average throws on an empty array', () => {
